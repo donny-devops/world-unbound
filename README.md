@@ -8,6 +8,12 @@ helicopters, jets, boats), a 5-star wanted/heat system, and starter missions.
 > **Original IP.** No GTA / Rockstar names, logos, characters or assets. "World Unbound" is
 > the project's own identity.
 
+> **Repository status:** the source code is not in this repository yet. Right now it holds
+> only this README and the GPL-3.0 `LICENSE`. The layout, commands, and engine contracts
+> below describe the project as it is developed on the Abacus platform. They will apply
+> here once the `react_native_space/` tree is pushed, so the commands below won't work
+> on a fresh clone of this repo until then.
+
 ---
 
 ## Architecture at a glance
@@ -103,7 +109,8 @@ yarn tsc --noEmit
 - `getState()` must be truthful: declare `view` and report a progress number; the HUD and the
   reported progress read the same values.
 
-See `game/README.md` and `.github/copilot-instructions.md` for the full rules.
+The full rules will live in `game/README.md` and `.github/copilot-instructions.md`
+once the source tree is pushed (neither file is in this repository yet).
 
 ---
 

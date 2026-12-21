@@ -1,0 +1,42 @@
+# Dependencies (Yarn 4 / Expo)
+node_modules/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# Expo / React Native build output (anchored so vendored libraries'
+# own dist/ folders under game/vendor/ stay committed)
+.expo/
+.expo-shared/
+/react_native_space/dist/
+/react_native_space/web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Game verification output (check.py writes frames here)
+/react_native_space/game/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
